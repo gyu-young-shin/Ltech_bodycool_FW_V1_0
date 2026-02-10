@@ -1,0 +1,12 @@
+../Core/Src/BLDC_moter.c:35:6:BLDC_SetSpeedTarget	16	static
+../Core/Src/BLDC_moter.c:50:6:BLDC_Speed_Task_1s	8	static
+../Core/Src/BLDC_moter.c:74:6:BLDC_Stop_Task_1s	8	static
+../Core/Src/BLDC_moter.c:116:6:BLDC_StartHoming	8	static
+../Core/Src/BLDC_moter.c:126:6:BLDC_Homing_Task_1s	8	static
+../Core/Src/BLDC_moter.c:146:6:Gain_Set	16	static
+../Core/Src/BLDC_moter.c:263:6:Gain_All_Off	8	static
+../Core/Src/BLDC_moter.c:276:6:Slope_Task_1s	8	static
+../Core/Src/BLDC_moter.c:304:6:Slope_SetTarget	16	static
+../Core/Src/BLDC_moter.c:335:6:MOTOR_SLOPE_STOP	8	static
+../Core/Src/BLDC_moter.c:341:6:MOTOR_SLOPE_UP	8	static
+../Core/Src/BLDC_moter.c:355:6:MOTOR_SLOPE_DOWN	8	static

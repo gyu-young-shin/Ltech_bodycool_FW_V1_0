@@ -1,0 +1,13 @@
+../Core/Src/uart.c:30:5:_write	24	static
+../Core/Src/uart.c:36:6:HAL_UART_RxCpltCallback	24	static
+../Core/Src/uart.c:63:10:Modbus_CRC16	24	static
+../Core/Src/uart.c:84:6:UART_SendPacket	88	static
+../Core/Src/uart.c:106:6:UART_Parse	32	static
+../Core/Src/uart.c:167:6:SendEMRStatus	16	static
+../Core/Src/uart.c:173:6:SetTimer	16	static
+../Core/Src/uart.c:182:6:SetSpeed	16	static
+../Core/Src/uart.c:191:6:SetLocation	16	static
+../Core/Src/uart.c:197:6:SetSlope	16	static
+../Core/Src/uart.c:206:6:StartMotor	4	static
+../Core/Src/uart.c:211:6:StopMotor	4	static
+../Core/Src/uart.c:215:6:PauseMotor	4	static

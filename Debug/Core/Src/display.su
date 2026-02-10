@@ -1,0 +1,8 @@
+../Core/Src/display.c:13:9:ttl7447	16	static
+../Core/Src/display.c:31:9:fnd_with_dot	24	static
+../Core/Src/display.c:44:6:DisplayFND	24	static
+../Core/Src/display.c:75:6:counter0to9999	16	static
+../Core/Src/display.c:83:6:count_time	16	static
+../Core/Src/display.c:91:6:DisplayTimeMMSS	24	static
+../Core/Src/display.c:108:6:DisplayFND_All	16	static
+../Core/Src/display.c:117:6:Buzzer_CON	16	static
